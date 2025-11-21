@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Random Numbers Array</title>
+</head>
+<body>
+    <button onclick="addNumber()">Add Random Number</button>
+    <div id="result"></div>
+    
+    <script>
+        // Массив с 30 случайными числами от 0 до 99 включительно
+        let numbers = [];
+        
+        for(let i = 0; i < 30; i++) {
+            numbers.push(Math.floor(Math.random() * 100));
+        }
+        
+        function addNumber() {
+            const newNum = Math.floor(Math.random() * 100);
+            numbers.push(newNum); // Добавляем новое случайное число
+            
+            document.getElementById('result').innerHTML = `Current array length: ${numbers.length}<br>Last added number: ${newNum}`;
+        }
+    </script>
+</body>
+</html>
